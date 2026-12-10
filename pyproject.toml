@@ -1,0 +1,11 @@
+
+[project]
+name = "2d-wave-propagation"
+version = "0.1.0"
+description = "Numerical simulation of two-dimensional wave propagation, obstacles, and interference."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "numpy==2.5.5",
+    "matplotlib==3.11.2",
+]
