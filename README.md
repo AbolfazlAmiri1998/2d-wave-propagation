@@ -1,6 +1,8 @@
 # 2D Wave Propagation, Obstacles, and Interference
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.14%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-2.5.5-013243?logo=numpy&logoColor=white)](https://numpy.org/)
 
 ## Project Overview
 
@@ -115,8 +117,8 @@ The two-source experiment uses a longer simulation interval to examine the resul
 ## Requirements
 
 - Python 3.14 or later
-- NumPy
-- Matplotlib
+- NumPy 2.5.5
+- Matplotlib 3.11.2
 - Jupyter support in Visual Studio Code or another Jupyter environment
 
 Install the required Python packages with:
@@ -159,6 +161,5 @@ The notebook includes the theoretical formulation, finite-difference discretizat
 
 ## License
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3.14%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![NumPy](https://img.shields.io/badge/NumPy-2.5.5-013243?logo=numpy&logoColor=white)](https://numpy.org/)
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
