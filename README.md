@@ -12,18 +12,18 @@ The project was developed as part of the **Sharif Summer School – Session 3 Pr
 
 The governing equation is the two-dimensional scalar wave equation:
 
-$$
+$
 \frac{\partial^2 u}{\partial t^2}
 =
-$$
-$$
+$
+$
 c^2
 \left(
 \frac{\partial^2 u}{\partial x^2}
 +
 \frac{\partial^2 u}{\partial y^2}
 \right),
-$$
+$
 
 where:
 
