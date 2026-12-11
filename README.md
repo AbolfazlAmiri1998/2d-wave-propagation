@@ -1,40 +1,34 @@
 # 2D Wave Propagation, Obstacles, and Interference
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ## Project Overview
 
 This project presents a numerical study of two-dimensional wave propagation using an explicit finite-difference time-domain (FDTD) scheme.
 
 The simulations investigate the propagation of an initial Gaussian pulse, wave interaction with an internal obstacle, interference between two coherent sources, and the numerical stability of the finite-difference scheme.
 
-The project was developed as part of the **Sharif Summer School – Session 3 Project**, organized by the Physics Scientific Association of Sharif University of Technology.
+The project was developed as part of the **Sharif Summer School - Session 3 Project**, organized by the Physics Scientific Association of Sharif University of Technology.
 
 ## Physical Model
 
 The governing equation is the two-dimensional scalar wave equation:
 
 $$
-\frac{\partial^2 u}{\partial t^2}
-=
-c^2\left(
-\frac{\partial^2 u}{\partial x^2}
-+
-\frac{\partial^2 u}{\partial y^2}
-\right)
+\frac{\partial^2 u}{\partial t^2} = c^2\left( \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} \right)
 $$
 
 where:
 
 - $u(x,y,t)$ is the scalar wave field.
 - $c$ is the wave propagation speed.
-- $x$ and $y$ are spatial coordinates.
+- $x$ and \(y\) are spatial coordinates.
 - $t$ is time.
 
 For the two-source experiment, the model is extended by including an external source term:
 
 $$
-\frac{\partial^2 u}{\partial t^2}
-=
-c^2\nabla^2u+S(x,y,t).
+\frac{\partial^2 u}{\partial t^2} = c^2\nabla^2u + S(x,y,t)
 $$
 
 ## Numerical Method
@@ -46,17 +40,13 @@ The resulting explicit update scheme advances the numerical solution in time usi
 For a two-dimensional uniform grid, the Courant–Friedrichs–Lewy (CFL) stability condition is
 
 $$
-\left(\frac{c\Delta t}{\Delta x}\right)^2
-+
-\left(\frac{c\Delta t}{\Delta y}\right)^2
-\leq 1.
+\left(\frac{c\Delta t}{\Delta x}\right)^2 + \left(\frac{c\Delta t}{\Delta y}\right)^2 \leq 1
 $$
 
 For a square grid, where $\Delta x=\Delta y$, this becomes
 
 $$
-\frac{c\Delta t}{\Delta x}
-\leq \frac{1}{\sqrt{2}}.
+\frac{c\Delta t}{\Delta x} \leq \frac{1}{\sqrt{2}}
 $$
 
 The simulations use a Courant number of 0.5 for the stable baseline configuration.
@@ -76,7 +66,7 @@ The notebook contains the following numerical experiments:
 The outer boundaries of the computational domain are modeled using homogeneous Dirichlet conditions:
 
 $$
-u=0.
+u=0
 $$
 
 These boundaries can produce reflections and should not be interpreted as perfectly absorbing boundaries.
@@ -169,4 +159,6 @@ The notebook includes the theoretical formulation, finite-difference discretizat
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.14%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-2.5.5-013243?logo=numpy&logoColor=white)](https://numpy.org/)
