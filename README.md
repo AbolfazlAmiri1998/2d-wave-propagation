@@ -15,6 +15,8 @@ The governing equation is the two-dimensional scalar wave equation:
 $$
 \frac{\partial^2 u}{\partial t^2}
 =
+$$
+$$
 c^2
 \left(
 \frac{\partial^2 u}{\partial x^2}
